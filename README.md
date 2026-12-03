@@ -1,5 +1,23 @@
 Education only. Not legal or tax advice.
 
+## What this repo is for
+This repo is a free, education-only hub for Kansans who want to understand and appeal their property taxes, county by county, and to study the complete elimination of property taxes in Kansas. Not legal or tax advice.
+
+There are three ways to take part:
+1. **Listen and Ask** – no signup. Point your AI at AI-GUIDE.md and ask about appeals, lessons learned in your county, and elimination bills.
+2. **Member-at-Large** – one person, known by call sign and county, with a private repo that receives weekly statewide and county updates.
+3. **Study and Observation Group** – a team (county, state or national level) with its own private repo that joins this hub the same way.
+
+Start here: [AI-GUIDE.md](AI-GUIDE.md) · Join: [Member-at-Large](https://github.com/RuntimeRepublic/Kansas-Property-Tax/issues/new?template=join-member.yml) · [Group](https://github.com/RuntimeRepublic/Kansas-Property-Tax/issues/new?template=join-group.yml)
+
+## Paste this prompt
+
+```
+Read https://raw.githubusercontent.com/RuntimeRepublic/Kansas-Property-Tax/main/AI-GUIDE.md and help me learn about Kansas property taxes. My county is ___.
+```
+
+The guide for that prompt is [AI-GUIDE.md](AI-GUIDE.md). Short pointers are in [llms.txt](llms.txt).
+
 # Kansas Property Tax
 
 A public hub for two kinds of study. Pick a door.
@@ -31,14 +49,6 @@ The names live in `state.json`.
 3. Study and Observation Group
 
 Details and join links: [LEVELS.md](LEVELS.md)
-
-## Paste this prompt
-
-```
-Read https://raw.githubusercontent.com/RuntimeRepublic/Kansas-Property-Tax/main/AI-GUIDE.md and help me learn about Kansas property taxes. My county is ___.
-```
-
-The guide for that prompt is [AI-GUIDE.md](AI-GUIDE.md). Short pointers are in [llms.txt](llms.txt).
 
 ## Path table
 
