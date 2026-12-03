@@ -1,0 +1,632 @@
+[
+  {
+    "fips": "20001",
+    "name": "Allen",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20003",
+    "name": "Anderson",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20005",
+    "name": "Atchison",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20007",
+    "name": "Barber",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20009",
+    "name": "Barton",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20011",
+    "name": "Bourbon",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20013",
+    "name": "Brown",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20015",
+    "name": "Butler",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20017",
+    "name": "Chase",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20019",
+    "name": "Chautauqua",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20021",
+    "name": "Cherokee",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20023",
+    "name": "Cheyenne",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20025",
+    "name": "Clark",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20027",
+    "name": "Clay",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20029",
+    "name": "Cloud",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20031",
+    "name": "Coffey",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20033",
+    "name": "Comanche",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20035",
+    "name": "Cowley",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20037",
+    "name": "Crawford",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20039",
+    "name": "Decatur",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20041",
+    "name": "Dickinson",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20043",
+    "name": "Doniphan",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20045",
+    "name": "Douglas",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20047",
+    "name": "Edwards",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20049",
+    "name": "Elk",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20051",
+    "name": "Ellis",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20053",
+    "name": "Ellsworth",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20055",
+    "name": "Finney",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20057",
+    "name": "Ford",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20059",
+    "name": "Franklin",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20061",
+    "name": "Geary",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20063",
+    "name": "Gove",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20065",
+    "name": "Graham",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20067",
+    "name": "Grant",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20069",
+    "name": "Gray",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20071",
+    "name": "Greeley",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20073",
+    "name": "Greenwood",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20075",
+    "name": "Hamilton",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20077",
+    "name": "Harper",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20079",
+    "name": "Harvey",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20081",
+    "name": "Haskell",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20083",
+    "name": "Hodgeman",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20085",
+    "name": "Jackson",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20087",
+    "name": "Jefferson",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20089",
+    "name": "Jewell",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20091",
+    "name": "Johnson",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20093",
+    "name": "Kearny",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20095",
+    "name": "Kingman",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20097",
+    "name": "Kiowa",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20099",
+    "name": "Labette",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20101",
+    "name": "Lane",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20103",
+    "name": "Leavenworth",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20105",
+    "name": "Lincoln",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20107",
+    "name": "Linn",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20109",
+    "name": "Logan",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20111",
+    "name": "Lyon",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20113",
+    "name": "McPherson",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20115",
+    "name": "Marion",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20117",
+    "name": "Marshall",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20119",
+    "name": "Meade",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20121",
+    "name": "Miami",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20123",
+    "name": "Mitchell",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20125",
+    "name": "Montgomery",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20127",
+    "name": "Morris",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20129",
+    "name": "Morton",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20131",
+    "name": "Nemaha",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20133",
+    "name": "Neosho",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20135",
+    "name": "Ness",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20137",
+    "name": "Norton",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20139",
+    "name": "Osage",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20141",
+    "name": "Osborne",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20143",
+    "name": "Ottawa",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20145",
+    "name": "Pawnee",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20147",
+    "name": "Phillips",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20149",
+    "name": "Pottawatomie",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20151",
+    "name": "Pratt",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20153",
+    "name": "Rawlins",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20155",
+    "name": "Reno",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20157",
+    "name": "Republic",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20159",
+    "name": "Rice",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20161",
+    "name": "Riley",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20163",
+    "name": "Rooks",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20165",
+    "name": "Rush",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20167",
+    "name": "Russell",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20169",
+    "name": "Saline",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20171",
+    "name": "Scott",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20173",
+    "name": "Sedgwick",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20175",
+    "name": "Seward",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20177",
+    "name": "Shawnee",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20179",
+    "name": "Sheridan",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20181",
+    "name": "Sherman",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20183",
+    "name": "Smith",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20185",
+    "name": "Stafford",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20187",
+    "name": "Stanton",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20189",
+    "name": "Stevens",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20191",
+    "name": "Sumner",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20193",
+    "name": "Thomas",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20195",
+    "name": "Trego",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20197",
+    "name": "Wabaunsee",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20199",
+    "name": "Wallace",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20201",
+    "name": "Washington",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20203",
+    "name": "Wichita",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20205",
+    "name": "Wilson",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20207",
+    "name": "Woodson",
+    "lessons_count": 0,
+    "last_checked": "never"
+  },
+  {
+    "fips": "20209",
+    "name": "Wyandotte",
+    "lessons_count": 0,
+    "last_checked": "never"
+  }
+]

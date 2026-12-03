@@ -1,0 +1,44 @@
+name: Build index
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "0 12 * * 6"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the index
+        run: python scripts/build_index.py
+
+      - name: Commit the index if it changed
+        shell: bash
+        run: |
+          git add index
+          if git diff --cached --quiet; then
+            echo "Index unchanged."
+            exit 0
+          fi
+          at_sign=$(printf '\100')
+          host="users.noreply.github.com"
+          box="${GITHUB_ACTOR_ID}+${GITHUB_ACTOR}"
+          export GIT_AUTHOR_NAME="Index Builder"
+          export GIT_COMMITTER_NAME="Index Builder"
+          export GIT_AUTHOR_EMAIL="${box}${at_sign}${host}"
+          export GIT_COMMITTER_EMAIL="${GIT_AUTHOR_EMAIL}"
+          git commit -m "Update the public index" -m "Refs: KPT-CWC-001"
+          git push

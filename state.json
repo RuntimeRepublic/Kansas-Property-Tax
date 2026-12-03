@@ -1,0 +1,13 @@
+{
+  "state": "Kansas",
+  "code": "KS",
+  "fips": "20",
+  "hub_repo": "RuntimeRepublic/Kansas-Property-Tax",
+  "levels": [
+    "Listen and Ask",
+    "Member-at-Large",
+    "Study and Observation Group"
+  ],
+  "tax_appeal_board": "Kansas Board of Tax Appeals (BOTA)",
+  "board_url": "https://bota.kansas.gov/"
+}

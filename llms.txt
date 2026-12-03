@@ -1,0 +1,5 @@
+Education only. Not legal or tax advice.
+Guide: AI-GUIDE.md
+Counties: index/counties.json
+Lessons: index/lessons-all.md
+Calendar: index/calendar.md
