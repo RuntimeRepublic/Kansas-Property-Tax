@@ -1,0 +1,66 @@
+name: Join a Study and Observation Group
+description: Level 3. Call sign only.
+title: "Join: Study and Observation Group"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Education only. Not legal or tax advice.
+
+        Level 3, Study and Observation Group. Use a call sign only. Do not enter your address, parcel number, dollar amounts or name.
+  - type: input
+    id: callsign
+    attributes:
+      label: Call sign
+    validations:
+      required: true
+  - type: input
+    id: county
+    attributes:
+      label: County FIPS
+      description: Your county, as a five-digit FIPS code.
+      placeholder: "20173"
+    validations:
+      required: true
+  - type: input
+    id: level
+    attributes:
+      label: Level
+      description: Level 3.
+      value: Study and Observation Group
+    validations:
+      required: true
+  - type: textarea
+    id: counties
+    attributes:
+      label: Counties
+      description: County FIPS codes this group will study. One code per line.
+      placeholder: "20173"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where you found this hub
+      options:
+        - Facebook county group
+        - Facebook Page
+        - Coalition website
+        - RuntimeRepublic.com
+        - Yard sign
+        - Friend or family
+        - YouTube / Exit Point
+        - X
+        - Discord
+        - Meeting or event
+        - News
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: referrer
+    attributes:
+      label: Referrer
+      description: Call sign only, if someone sent you. Leave blank if none.
+    validations:
+      required: false

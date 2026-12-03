@@ -1,0 +1,74 @@
+name: After-action report
+description: What you learned from a property tax appeal. No personal data.
+title: "After-action report"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Education only. Not legal or tax advice.
+
+        Do not enter your address, parcel number, dollar amounts or name.
+  - type: input
+    id: county
+    attributes:
+      label: County (FIPS)
+      description: Five-digit county FIPS.
+      placeholder: "20173"
+    validations:
+      required: true
+  - type: input
+    id: tax_year
+    attributes:
+      label: Tax year
+      placeholder: "2026"
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: Route
+      description: Pick the one route used for this property and year.
+      options:
+        - Valuation appeal
+        - Payment under protest
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level reached
+      options:
+        - informal
+        - Small Claims
+        - BOTA regular
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome bucket
+      options:
+        - no change
+        - under 5%
+        - 5-15%
+        - over 15%
+    validations:
+      required: true
+  - type: textarea
+    id: what_worked
+    attributes:
+      label: What worked
+    validations:
+      required: true
+  - type: textarea
+    id: what_didnt
+    attributes:
+      label: What didn't
+    validations:
+      required: true
+  - type: textarea
+    id: one_tip
+    attributes:
+      label: One tip
+    validations:
+      required: true

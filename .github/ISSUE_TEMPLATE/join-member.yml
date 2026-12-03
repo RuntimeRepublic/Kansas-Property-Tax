@@ -1,0 +1,50 @@
+name: Join as Member-at-Large
+description: Level 2. Call sign only.
+title: "Join: Member-at-Large"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Education only. Not legal or tax advice.
+
+        Level 2, Member-at-Large. Use a call sign only. Do not enter your address, parcel number, dollar amounts or name.
+  - type: input
+    id: callsign
+    attributes:
+      label: Call sign
+    validations:
+      required: true
+  - type: input
+    id: county
+    attributes:
+      label: County FIPS
+      description: Five-digit county FIPS.
+      placeholder: "20173"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where you found this hub
+      options:
+        - Facebook county group
+        - Facebook Page
+        - Coalition website
+        - RuntimeRepublic.com
+        - Yard sign
+        - Friend or family
+        - YouTube / Exit Point
+        - X
+        - Discord
+        - Meeting or event
+        - News
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: referrer
+    attributes:
+      label: Referrer
+      description: Call sign only, if someone sent you. Leave blank if none.
+    validations:
+      required: false
