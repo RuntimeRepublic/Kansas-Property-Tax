@@ -1,6 +1,8 @@
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Evidence ideas
+
+Last checked: not yet. Confirm every fact with its linked official source before you act.
 
 These are study ideas. They are not a list of what a board requires. The form for the route is the list that matters. Forms are on [official-links.md](official-links.md).
 

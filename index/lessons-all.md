@@ -1,4 +1,4 @@
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # All county lessons
 
@@ -6,7 +6,7 @@ State: Kansas. Each section below is one county lessons file.
 
 ## Allen (20001)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -40,7 +40,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Anderson (20003)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -74,7 +74,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Atchison (20005)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -108,7 +108,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Barber (20007)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -142,7 +142,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Barton (20009)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -176,7 +176,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Bourbon (20011)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -210,7 +210,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Brown (20013)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -244,7 +244,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Butler (20015)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -278,7 +278,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Chase (20017)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -312,7 +312,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Chautauqua (20019)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -346,7 +346,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Cherokee (20021)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -380,7 +380,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Cheyenne (20023)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -414,7 +414,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Clark (20025)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -448,7 +448,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Clay (20027)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -482,7 +482,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Cloud (20029)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -516,7 +516,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Coffey (20031)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -550,7 +550,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Comanche (20033)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -584,7 +584,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Cowley (20035)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -618,7 +618,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Crawford (20037)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -652,7 +652,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Decatur (20039)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -686,7 +686,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Dickinson (20041)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -720,7 +720,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Doniphan (20043)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -754,7 +754,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Douglas (20045)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -788,7 +788,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Edwards (20047)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -822,7 +822,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Elk (20049)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -856,7 +856,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Ellis (20051)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -890,7 +890,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Ellsworth (20053)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -924,7 +924,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Finney (20055)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -958,7 +958,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Ford (20057)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -992,7 +992,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Franklin (20059)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1026,7 +1026,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Geary (20061)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1060,7 +1060,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Gove (20063)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1094,7 +1094,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Graham (20065)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1128,7 +1128,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Grant (20067)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1162,7 +1162,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Gray (20069)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1196,7 +1196,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Greeley (20071)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1230,7 +1230,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Greenwood (20073)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1264,7 +1264,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Hamilton (20075)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1298,7 +1298,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Harper (20077)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1332,7 +1332,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Harvey (20079)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1366,7 +1366,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Haskell (20081)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1400,7 +1400,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Hodgeman (20083)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1434,7 +1434,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Jackson (20085)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1468,7 +1468,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Jefferson (20087)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1502,7 +1502,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Jewell (20089)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1536,7 +1536,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Johnson (20091)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1570,7 +1570,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Kearny (20093)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1604,7 +1604,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Kingman (20095)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1638,7 +1638,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Kiowa (20097)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1672,7 +1672,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Labette (20099)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1706,7 +1706,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Lane (20101)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1740,7 +1740,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Leavenworth (20103)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1774,7 +1774,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Lincoln (20105)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1808,7 +1808,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Linn (20107)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1842,7 +1842,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Logan (20109)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1876,7 +1876,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Lyon (20111)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1910,7 +1910,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## McPherson (20113)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1944,7 +1944,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Marion (20115)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -1978,7 +1978,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Marshall (20117)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2012,7 +2012,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Meade (20119)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2046,7 +2046,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Miami (20121)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2080,7 +2080,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Mitchell (20123)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2114,7 +2114,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Montgomery (20125)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2148,7 +2148,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Morris (20127)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2182,7 +2182,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Morton (20129)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2216,7 +2216,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Nemaha (20131)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2250,7 +2250,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Neosho (20133)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2284,7 +2284,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Ness (20135)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2318,7 +2318,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Norton (20137)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2352,7 +2352,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Osage (20139)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2386,7 +2386,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Osborne (20141)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2420,7 +2420,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Ottawa (20143)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2454,7 +2454,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Pawnee (20145)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2488,7 +2488,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Phillips (20147)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2522,7 +2522,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Pottawatomie (20149)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2556,7 +2556,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Pratt (20151)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2590,7 +2590,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Rawlins (20153)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2624,7 +2624,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Reno (20155)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2658,7 +2658,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Republic (20157)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2692,7 +2692,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Rice (20159)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2726,7 +2726,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Riley (20161)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2760,7 +2760,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Rooks (20163)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2794,7 +2794,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Rush (20165)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2828,7 +2828,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Russell (20167)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2862,7 +2862,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Saline (20169)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2896,7 +2896,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Scott (20171)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2930,7 +2930,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Sedgwick (20173)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2964,7 +2964,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Seward (20175)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -2998,7 +2998,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Shawnee (20177)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3032,7 +3032,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Sheridan (20179)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3066,7 +3066,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Sherman (20181)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3100,7 +3100,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Smith (20183)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3134,7 +3134,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Stafford (20185)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3168,7 +3168,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Stanton (20187)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3202,7 +3202,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Stevens (20189)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3236,7 +3236,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Sumner (20191)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3270,7 +3270,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Thomas (20193)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3304,7 +3304,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Trego (20195)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3338,7 +3338,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Wabaunsee (20197)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3372,7 +3372,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Wallace (20199)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3406,7 +3406,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Washington (20201)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3440,7 +3440,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Wichita (20203)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3474,7 +3474,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Wilson (20205)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3508,7 +3508,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Woodson (20207)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
@@ -3542,7 +3542,7 @@ A published lesson uses a heading that starts with "## Lesson". This report form
 
 ## Wyandotte (20209)
 
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Lessons learned
 
