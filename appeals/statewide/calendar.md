@@ -1,6 +1,8 @@
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # The year by season
+
+Last checked: not yet. Confirm every fact with its linked official source before you act.
 
 Each date below has an official source. A date with no official source would be marked UNVERIFIED. When a due date falls on a Saturday or Sunday, [K.S.A. 79-2004](https://www.ksrevisor.gov/statutes/chapters/ch79/079_020_0004.html) moves the tax-payment date to the next day the county treasurer is open. Read the linked page before you rely on a date.
 

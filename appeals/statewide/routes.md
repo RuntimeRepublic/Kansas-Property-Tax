@@ -1,6 +1,8 @@
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Two routes
+
+Last checked: not yet. Confirm every fact with its linked official source before you act.
 
 Pick one route per property per year. This page is a reading guide. The statutes and the department guide control.
 

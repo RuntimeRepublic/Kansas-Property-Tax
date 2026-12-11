@@ -30,7 +30,7 @@ def main():
 
     records = []
     parts = [
-        "Education only. Not legal or tax advice.",
+        "For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.",
         "",
         "# All county lessons",
         "",

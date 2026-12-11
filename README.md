@@ -1,4 +1,4 @@
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 ## What this repo is for
 This repo is a free, education-only hub for Kansans who want to understand and appeal their property taxes, county by county, and to study the complete elimination of property taxes in Kansas. Not legal or tax advice.

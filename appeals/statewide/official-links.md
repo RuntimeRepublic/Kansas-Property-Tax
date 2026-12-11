@@ -1,6 +1,8 @@
-Education only. Not legal or tax advice.
+For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
 # Official links
+
+Last checked: not yet. Confirm every fact with its linked official source before you act.
 
 Use these pages for forms, guides, and statute text. This hub does not copy a filing fee, a street address, or an email from those sites.
 
