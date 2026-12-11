@@ -7,12 +7,18 @@
   "pass_score": 8,
   "question_count": 10,
   "status": "Draft for review. Each answer checked against the linked source on 2026-12-11. A human reviewer approves by merging the pull request.",
-  "disclaimer": "Education only. Not legal or tax advice. The statutes and official guides control.",
+  "validated": "2026-12-11",
+  "disclaimer": "For entertainment and educational purposes only. Not legal or tax advice. This information was checked against official sources on December 11, 2026, and is not valid after that date. Laws, forms and deadlines change. Before you act, confirm with the linked official source and your county appraiser.",
   "questions": [
     {
       "id": "ks-01",
       "question": "By what date does the county appraiser mail the yearly notice of value (classification and appraised value)?",
-      "choices": ["January 1", "On or before March 1", "May 15", "December 20"],
+      "choices": [
+        "January 1",
+        "On or before March 1",
+        "May 15",
+        "December 20"
+      ],
       "answer": 1,
       "explanation": "The county appraiser notifies each taxpayer of classification and appraised value each year on or before March 1.",
       "source": "https://www.ksrevenue.gov/pdf/Equalization_Appeal_Flow_Chart.pdf"
@@ -20,7 +26,12 @@
     {
       "id": "ks-02",
       "question": "How long do you have to appeal your real property valuation to the county appraiser?",
-      "choices": ["10 days after the notice is mailed", "30 days after the notice is mailed", "60 days after the notice is mailed", "Until December 20"],
+      "choices": [
+        "10 days after the notice is mailed",
+        "30 days after the notice is mailed",
+        "60 days after the notice is mailed",
+        "Until December 20"
+      ],
       "answer": 1,
       "explanation": "You give notice to the county appraiser within 30 days after the date the valuation notice was mailed. Count from the mailing date, not the day you opened it.",
       "source": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_014_0048.html"
@@ -28,7 +39,12 @@
     {
       "id": "ks-03",
       "question": "What is the first meeting in a valuation appeal?",
-      "choices": ["A hearing in district court", "An informal meeting with the county appraiser or the appraiser's designee", "A hearing before the county commission", "A meeting with your state representative"],
+      "choices": [
+        "A hearing in district court",
+        "An informal meeting with the county appraiser or the appraiser's designee",
+        "A hearing before the county commission",
+        "A meeting with your state representative"
+      ],
       "answer": 1,
       "explanation": "The county appraiser arranges an informal meeting with the taxpayer about the property. It is the first step.",
       "source": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_014_0048.html"
@@ -36,7 +52,12 @@
     {
       "id": "ks-04",
       "question": "By when must informal hearings be held, and by when must results be mailed?",
-      "choices": ["Held by March 1, mailed by March 15", "Held by May 15, mailed by May 20", "Held by June 30, mailed by July 15", "There is no deadline"],
+      "choices": [
+        "Held by March 1, mailed by March 15",
+        "Held by May 15, mailed by May 20",
+        "Held by June 30, mailed by July 15",
+        "There is no deadline"
+      ],
       "answer": 1,
       "explanation": "Informal hearings must be held by May 15 and results mailed by May 20.",
       "source": "https://www.ksrevenue.gov/pdf/Equalization_Appeal_Flow_Chart.pdf"
@@ -44,7 +65,12 @@
     {
       "id": "ks-05",
       "question": "You own a single-family home and disagree with the informal meeting results. Where must your next appeal go?",
-      "choices": ["Straight to the full Board of Tax Appeals (Regular Division)", "The Small Claims and Expedited Hearings Division of the Board of Tax Appeals", "The Kansas Supreme Court", "The county treasurer"],
+      "choices": [
+        "Straight to the full Board of Tax Appeals (Regular Division)",
+        "The Small Claims and Expedited Hearings Division of the Board of Tax Appeals",
+        "The Kansas Supreme Court",
+        "The county treasurer"
+      ],
       "answer": 1,
       "explanation": "Appeals involving single-family residential property must be heard first by the Small Claims Division before going to the Regular Division.",
       "source": "https://bota.kansas.gov/wp-content/uploads/Statutes_Regulations/Small-Claims-General-Info-Pamphlet.pdf"
@@ -52,7 +78,12 @@
     {
       "id": "ks-06",
       "question": "How long do you have to file with the Board of Tax Appeals after the informal meeting results are mailed?",
-      "choices": ["15 days", "30 days from the mailing date of the results", "90 days", "One year"],
+      "choices": [
+        "15 days",
+        "30 days from the mailing date of the results",
+        "90 days",
+        "One year"
+      ],
       "answer": 1,
       "explanation": "File the proper form with the Board of Tax Appeals within 30 days from the mailing date of the informal meeting results. The form is usually part of the results notice. Filing fees may apply.",
       "source": "https://www.ksrevenue.gov/pdf/pvdappealpup.pdf"
@@ -60,7 +91,12 @@
     {
       "id": "ks-07",
       "question": "Once you file with the Small Claims Division, how soon must the hearing be held?",
-      "choices": ["Within 10 days", "Within 60 days, unless you waive that time", "Within 6 months", "Whenever the board schedules it"],
+      "choices": [
+        "Within 10 days",
+        "Within 60 days, unless you waive that time",
+        "Within 6 months",
+        "Whenever the board schedules it"
+      ],
       "answer": 1,
       "explanation": "The small claims hearing is held within 60 days after the appeal is filed, unless the taxpayer waives that time.",
       "source": "https://www.ksrevisor.gov/statutes/chapters/ch74/074_024_0033f.html"
@@ -68,7 +104,12 @@
     {
       "id": "ks-08",
       "question": "Can you both appeal your valuation in the spring and pay under protest in December for the same property and the same year?",
-      "choices": ["Yes, you can do both", "No. Pick one route per property per year", "Only if the county agrees", "Only for commercial property"],
+      "choices": [
+        "Yes, you can do both",
+        "No. Pick one route per property per year",
+        "Only if the county agrees",
+        "Only for commercial property"
+      ],
       "answer": 1,
       "explanation": "No protest of a year's valuation may be filed when an appeal of that valuation was started under K.S.A. 79-1448. Choose one route per property per year.",
       "source": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html"
@@ -76,7 +117,12 @@
     {
       "id": "ks-09",
       "question": "You pay your taxes yourself before December 20. What is the latest day to file a payment-under-protest statement?",
-      "choices": ["November 1", "December 20", "April 15", "There is no deadline"],
+      "choices": [
+        "November 1",
+        "December 20",
+        "April 15",
+        "There is no deadline"
+      ],
       "answer": 1,
       "explanation": "The protest is filed at the time of paying, or, if the taxes are paid before December 20, no later than December 20. (If an escrow or tax service paid at least half by December 20, the date is January 31.)",
       "source": "https://www.ksrevenue.gov/pdf/PVDAGOpinion2013-022.pdf"
@@ -84,7 +130,12 @@
     {
       "id": "ks-10",
       "question": "Which commercial properties may choose the Small Claims Division instead of the Regular Division?",
-      "choices": ["Any commercial property", "Commercial property appraised at $3 million or less", "Only agricultural land", "None. Small Claims is for homes only"],
+      "choices": [
+        "Any commercial property",
+        "Commercial property appraised at $3 million or less",
+        "Only agricultural land",
+        "None. Small Claims is for homes only"
+      ],
       "answer": 1,
       "explanation": "The Small Claims Division hears single-family residential appeals and commercial properties appraised at three million dollars or less.",
       "source": "https://bota.kansas.gov/?p=179"
