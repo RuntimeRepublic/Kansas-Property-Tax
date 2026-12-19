@@ -5,6 +5,8 @@ import json
 import shutil
 from pathlib import Path
 
+import build_assistant
+
 ROOT = Path(__file__).resolve().parents[1]
 COUNTIES_ROOT = ROOT / "appeals" / "counties"
 INDEX = ROOT / "index"
@@ -73,6 +75,7 @@ def main():
         INDEX / "calendar.md",
     )
     print(f"Indexed {len(records)} counties.")
+    build_assistant.main()
 
 
 if __name__ == "__main__":

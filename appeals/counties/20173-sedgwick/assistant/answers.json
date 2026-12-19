@@ -1,0 +1,69 @@
+[
+  {
+    "question": "My bill is too high. Can I protest it?",
+    "uses": [
+      "about-value",
+      "two-routes",
+      "no-double"
+    ],
+    "answer": "A protest is about the property's value or class. The tax rate and the size of the bill are set by local budgets, which is a different fight."
+  },
+  {
+    "question": "I haven't paid yet. When is the form due?",
+    "uses": [
+      "pup-when-paying",
+      "pup-where",
+      "weekend",
+      "pay-first"
+    ],
+    "answer": "The form can go to the county treasurer with the payment."
+  },
+  {
+    "question": "I already paid. Is it too late?",
+    "uses": [
+      "pup-paid-early",
+      "weekend-protest",
+      "pup-second-half"
+    ],
+    "answer": "It depends on the date paid and whether a mortgage company paid it. The treasurer can confirm."
+  },
+  {
+    "question": "My mortgage company pays my taxes. When is the form due?",
+    "uses": [
+      "pup-escrow"
+    ],
+    "answer": "The later January date applies when the company paid at least half by December 20."
+  },
+  {
+    "question": "I appealed in March. Can I protest now?",
+    "uses": [
+      "no-double",
+      "two-routes"
+    ],
+    "answer": "Generally no, for the same property and the same year's value."
+  },
+  {
+    "question": "What do I gather first?",
+    "uses": [
+      "record-card",
+      "about-value"
+    ],
+    "answer": "People usually start by checking the record card for mistakes in size, age, condition or class."
+  },
+  {
+    "question": "What happens after I file?",
+    "uses": [
+      "informal",
+      "next-level",
+      "if-value-drops"
+    ],
+    "answer": "An informal meeting comes first, then a written result."
+  },
+  {
+    "question": "Can I drop it later?",
+    "uses": [
+      "abandon"
+    ],
+    "answer": "Dropping it closes the door for that year."
+  }
+]
