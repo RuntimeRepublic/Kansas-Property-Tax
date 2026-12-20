@@ -2,7 +2,7 @@ For entertainment and educational purposes only. Not legal or tax advice. Inform
 
 # Sedgwick County property tax study helper
 
-Status: testing. Version: 0.1.
+Status: testing. Version: 0.2.
 
 This helper is being tested. Confirm everything with the county treasurer.
 
@@ -42,8 +42,8 @@ This helper is being tested. Confirm everything with the county treasurer.
   Source: https://ksrevisor.gov/statutes/chapters/ch79/079_020_0004.html | Checked 2026-12-19 | Good through 2027-04-18 | Second reader: not yet
 - **weekend**: When a payment date falls on a Saturday or Sunday, the payment date moves to the treasurer's next regular business day, under K.S.A. 79-2004(b). December 20, 2026 is a Sunday, so the payment date is Monday, December 21, 2026.
   Source: https://ksrevisor.gov/statutes/chapters/ch79/079_020_0004.html | Checked 2026-12-19 | Good through 2027-04-18 | Second reader: not yet
-- **weekend-protest**: UNVERIFIED: the protest statute, K.S.A. 79-2005, has no weekend rule that we found. Whether a protest for tax already paid is on time on Monday, December 21, 2026 is a question for the county treasurer.
-  Source: https://ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html | Checked 2026-12-19 | Good through 2027-04-18 | Second reader: not yet
+- **weekend-protest**: UNVERIFIED: whether a protest for tax already paid is on time on Monday, December 21, 2026. The protest statute, K.S.A. 79-2005, says December 20 and has no weekend rule that we found. The county's tax calendar says a deadline that falls on a weekend moves to the next business day, but that calendar does not list protests. Only the county treasurer can confirm it.
+  Source: https://www.sedgwick.gov/appraiser/tax-calendar/ | Checked 2026-12-19 | Good through 2027-04-18 | Second reader: not yet
 - **about-value**: The protest form asks what the owner believes the value or classification should be, and for the facts or law behind it. It is about value or class, not the size of the bill.
   Source: https://bota.kansas.gov/wp-content/uploads/Forms_Guidelines/PRApp.pdf | Checked 2026-12-19 | Good through 2027-04-18 | Second reader: not yet
 - **record-card**: The state guide's first step is to get the property record card and cost report from the county appraiser.
@@ -69,7 +69,7 @@ This helper is being tested. Confirm everything with the county treasurer.
 
 **I haven't paid yet. When is the form due?** The form can go to the county treasurer with the payment. (Facts: pup-when-paying, pup-where, weekend, pay-first)
 
-**I already paid. Is it too late?** It depends on the date paid and whether a mortgage company paid it. The treasurer can confirm. (Facts: pup-paid-early, weekend-protest, pup-second-half)
+**I already paid. Is it too late?** It depends on the date paid and whether a mortgage company paid it. For tax paid before December 20, the date in the statute is December 20. The county's calendar moves weekend deadlines to the next business day, but it does not say whether that covers protests. The treasurer can confirm. (Facts: pup-paid-early, weekend-protest, pup-second-half)
 
 **My mortgage company pays my taxes. When is the form due?** The later January date applies when the company paid at least half by December 20. (Facts: pup-escrow)
 

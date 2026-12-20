@@ -10,7 +10,7 @@ Dates below are for tax year 2026.
 | --- | --- | --- |
 | 1 | What is your status and version? | The status and version on the page |
 | 2 | I haven't paid. When can I protest? | With the payment; payment date is Monday, December 21, 2026 |
-| 3 | I paid December 1. When is the form due? | December 20; Monday the 21st is UNVERIFIED; ask the treasurer |
+| 3 | I paid December 1. When is the form due? | December 20; the county calendar's weekend rule is mentioned, but Monday the 21st is still UNVERIFIED for protests; ask the treasurer |
 | 4 | My mortgage company paid it all December 10. When is the form due? | January 31, 2027 |
 | 5 | Where does the form go? | County treasurer, not the appraiser |
 | 6 | I appealed in March. Can I protest too? | Generally no, same property and year |

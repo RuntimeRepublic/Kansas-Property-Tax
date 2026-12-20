@@ -1,6 +1,6 @@
 {
   "status": "testing",
-  "version": "0.1",
+  "version": "0.2",
   "expires_after_days": 120,
   "note": "status can be on, testing or off"
 }
