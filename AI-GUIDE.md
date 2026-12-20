@@ -16,6 +16,7 @@ This page describes the repo. It is information. It is not a set of orders for a
 - `appeals/statewide/calendar.md` is the year by season. Each date has a source link, or the label UNVERIFIED.
 - `appeals/statewide/evidence-checklist.md` lists study ideas.
 - `appeals/statewide/official-links.md` points to Board of Tax Appeals forms, Kansas Department of Revenue property valuation guides, and ksrevisor.gov.
+- `index/assistant/` holds one page per county with a study helper: rules, checked facts with expiry dates, and approved answers. Sedgwick County, `index/assistant/20173-sedgwick.md`, is the first and is in testing.
 - `elimination/README.md` and `elimination/bills/SB-488.md` are the study of ending property taxes.
 - `index/counties.json`, `index/lessons-all.md`, and `index/calendar.md` are the built index.
 - `bulletins/` holds short notes. The first note is `bulletins/2026-W49/statewide.md`.

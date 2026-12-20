@@ -1,0 +1,170 @@
+[
+  {
+    "id": "two-routes",
+    "fact": "A value can be appealed only once per property per tax year. The two routes are the valuation appeal in March and payment under protest at tax time.",
+    "source": "https://www.sedgwickcounty.org/appraiser/appeals/",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "march-appeal",
+    "fact": "The valuation notice is mailed around March 1. The appeal form on the back goes back to the county appraiser within 30 days of mailing.",
+    "source": "https://www.sedgwickcounty.org/appraiser/appeals/",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "no-double",
+    "fact": "A value cannot be protested at tax time if an appeal of that same year's value was already started under K.S.A. 79-1448. The statute lists narrow exceptions.",
+    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "pup-where",
+    "fact": "Payment under protest uses a state form. It is filed with the county treasurer, not the appraiser.",
+    "source": "https://bota.kansas.gov/wp-content/uploads/Forms_Guidelines/PRApp.pdf",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "pup-when-paying",
+    "fact": "A protest can be filed at the time the tax is paid.",
+    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "pup-paid-early",
+    "fact": "If the tax was paid before December 20, the protest form is due no later than December 20.",
+    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "pup-escrow",
+    "fact": "If a mortgage, escrow or tax service company paid at least half the tax by December 20, the protest form is due by January 31 of the next year.",
+    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "pup-second-half",
+    "fact": "The second-half payment, due May 10, can be protested only if the first half was not protested.",
+    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "pay-first",
+    "fact": "The treasurer accepts a protested payment only if the required first-half or full payment was made on time. Protesting does not replace paying.",
+    "source": "https://www.sedgwickcounty.org/treasurer/frequently-asked-questions/",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "due-dates",
+    "fact": "Real estate tax is due in full by December 20, or half by December 20 and half by May 10.",
+    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0004.html",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "weekend",
+    "fact": "When a payment date falls on a Saturday or Sunday, the payment date moves to the treasurer's next regular business day, under K.S.A. 79-2004(b). December 20, 2026 is a Sunday, so the payment date is Monday, December 21, 2026.",
+    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0004.html",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "weekend-protest",
+    "fact": "UNVERIFIED: the protest statute, K.S.A. 79-2005, has no weekend rule that we found. Whether a protest for tax already paid is on time on Monday, December 21, 2026 is a question for the county treasurer.",
+    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "about-value",
+    "fact": "The protest form asks what the owner believes the value or classification should be, and for the facts or law behind it. It is about value or class, not the size of the bill.",
+    "source": "https://bota.kansas.gov/wp-content/uploads/Forms_Guidelines/PRApp.pdf",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "record-card",
+    "fact": "The state guide's first step is to get the property record card and cost report from the county appraiser.",
+    "source": "https://www.ksrevenue.gov/pdf/pvdappealpup.pdf",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "informal",
+    "fact": "After a valid protest is filed, the county appraiser schedules an informal meeting within 15 days of receiving it.",
+    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "county-evidence",
+    "fact": "In a state appeal the county must produce evidence for its value, and its value is not presumed correct. Leased commercial and industrial property has a different rule.",
+    "source": "https://www.ksrevenue.gov/pdf/pvdappealpup.pdf",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "next-level",
+    "fact": "After the informal result is mailed, the owner has 30 days to appeal to the Kansas Board of Tax Appeals. Single-family homes go to Small Claims first. Filing fees may apply.",
+    "source": "https://www.ksrevenue.gov/pdf/pvdappealpup.pdf",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "abandon",
+    "fact": "Abandoning a protest ends any other appeal for that property and tax year.",
+    "source": "https://www.ksrevenue.gov/pdf/pvdappealpup.pdf",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "if-value-drops",
+    "fact": "If the value changes, Sedgwick County gives a credit on the May tax bill, or a refund if the protest was filed with the May 10 payment.",
+    "source": "https://www.sedgwickcounty.org/appraiser/appeals/",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "bills-late",
+    "fact": "The treasurer reported that mailed 2026 bills are arriving late. The amount owed is online at https://ssc.sedgwickcounty.org/propertytax",
+    "source": "https://www.sedgwickcounty.org/treasurer/",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  },
+  {
+    "id": "contacts",
+    "fact": "Treasurer: https://www.sedgwickcounty.org/treasurer/contact/ and Appraiser: https://www.sedgwickcounty.org/appraiser/contact/",
+    "source": "https://www.sedgwickcounty.org/treasurer/contact/",
+    "checked": "2026-12-19",
+    "checked_by": "Claude, for Longbow",
+    "second_reader": null
+  }
+]

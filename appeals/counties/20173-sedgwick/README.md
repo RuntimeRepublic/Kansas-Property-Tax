@@ -6,11 +6,14 @@ State: Kansas (KS)
 
 FIPS: 20173
 
-Last checked: never
+Last checked: 2026-12-19
 
 ## Where to file (official links only)
 
-The valuation notice comes from the county appraiser. This page does not list a county website. None has been checked.
+- March valuation appeal: [county appraiser appeals page](https://www.sedgwickcounty.org/appraiser/appeals/)
+- Payment under protest: filed with the county treasurer. [Treasurer contact](https://www.sedgwickcounty.org/treasurer/contact/) and [treasurer questions](https://www.sedgwickcounty.org/treasurer/frequently-asked-questions/)
+- [Protest form (PDF)](https://bota.kansas.gov/wp-content/uploads/Forms_Guidelines/PRApp.pdf)
+- [Look up the amount owed](https://ssc.sedgwickcounty.org/propertytax)
 
 Statewide official links: [official-links.md](../../statewide/official-links.md)
 
@@ -20,7 +23,9 @@ https://bota.kansas.gov/
 
 ## Local notes
 
-No local notes yet.
+- The county says a value can be appealed only once per tax year.
+- The treasurer reported that mailed 2026 bills are arriving late. Amounts are online at the link above.
+- Study helper for your own AI (testing): [assistant](assistant/README.md)
 
 ## Lessons learned
 
