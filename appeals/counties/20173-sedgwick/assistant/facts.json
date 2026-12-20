@@ -89,8 +89,8 @@
   },
   {
     "id": "weekend-protest",
-    "fact": "UNVERIFIED: the protest statute, K.S.A. 79-2005, has no weekend rule that we found. Whether a protest for tax already paid is on time on Monday, December 21, 2026 is a question for the county treasurer.",
-    "source": "https://ksrevisor.gov/statutes/chapters/ch79/079_020_0005.html",
+    "fact": "UNVERIFIED: whether a protest for tax already paid is on time on Monday, December 21, 2026. The protest statute, K.S.A. 79-2005, says December 20 and has no weekend rule that we found. The county's tax calendar says a deadline that falls on a weekend moves to the next business day, but that calendar does not list protests. Only the county treasurer can confirm it.",
+    "source": "https://www.sedgwick.gov/appraiser/tax-calendar/",
     "checked": "2026-12-19",
     "checked_by": "Claude, for Longbow",
     "second_reader": null
