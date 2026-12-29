@@ -54,6 +54,14 @@ body:
     id: missing
     attributes:
       label: If it can't be mapped yet, what exactly is missing?
+  - type: textarea
+    id: json
+    attributes:
+      label: Research JSON (county-map-report/1)
+      description: Paste the JSON block your AI made at the end of the prompt, exactly as it gave it. The format is in MAP-STATUS.md.
+      render: json
+    validations:
+      required: true
   - type: input
     id: by
     attributes:

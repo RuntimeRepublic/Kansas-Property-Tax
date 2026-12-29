@@ -29,6 +29,37 @@ Maps cover counties and taxing districts only. No parcels with owner names, no a
    - stays `review` until the map files are built.
 3. **Build.** Lean Office Pro turns the verified research into the county's map files (taxing district boundaries and levies, in Team-Registry `data/taxing/`), then sets `map_status` to `mapped` with the date.
 
+### Research JSON format (county-map-report/1)
+
+The "Do it yourself" prompt asks the member's AI to end with one JSON block in this shape. It is pasted into the County map report form, so a verified report can be loaded without retyping. District `kind` values match the layer names in Team-Registry `data/taxing/` files.
+
+```json
+{
+  "format": "county-map-report/1",
+  "state": "KS",
+  "county": "Sheridan",
+  "fips": "20179",
+  "checked": "2026-12-29",
+  "levy_year": "2026",
+  "verdict": "can-be-mapped",
+  "budget_source": "https://...",
+  "gis": "https://... or null",
+  "countywide": [
+    { "name": "Sheridan County", "mills": 0.000, "source": "https://...", "unverified": false }
+  ],
+  "districts": [
+    { "name": "Hoxie", "kind": "city", "mills": 0.000, "source": "https://...", "unverified": false }
+  ],
+  "missing": "",
+  "by": "call sign"
+}
+```
+
+- `verdict`: `can-be-mapped` or `cant-be-mapped-yet`.
+- `kind`: `city`, `unsd` (school district), `township`, `fire`, `library`, `recreation`, `cemetery`, `drainage`, `watershed`, `hospital`, `improvement`, `industrial` or `other`.
+- `mills`: a number, three decimals, exactly as the source shows. `unverified: true` when it could not be confirmed.
+- No owner names, addresses, parcel numbers or personal dollar amounts.
+
 ### Verifier checklist
 
 - [ ] Every link opens and is an official government source (county, city, school district, the State of Kansas).
@@ -38,5 +69,6 @@ Maps cover counties and taxing districts only. No parcels with owner names, no a
 - [ ] The GIS or API link (if any) is public and shows taxing district boundaries.
 - [ ] No owner names, addresses, parcel numbers or personal dollar amounts.
 - [ ] The verdict follows from the evidence.
+- [ ] The JSON block matches the rest of the report and is valid JSON.
 
 The BlueprintLiberty.com Team Sync plugin and the public map on RuntimeRepublic.github.io read this file. Change a status through a reviewed pull request.
