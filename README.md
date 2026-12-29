@@ -55,7 +55,7 @@ Details and join links: [LEVELS.md](LEVELS.md)
 | Path | What it holds |
 | --- | --- |
 | `state.json` | State name, code, board, and the three levels |
-| `data/counties.csv` | All 105 counties |
+| `data/counties.csv` | All 105 counties, with map status ([MAP-STATUS.md](MAP-STATUS.md)) |
 | `appeals/counties/` | One folder per county |
 | `appeals/statewide/routes.md` | The two routes and the next level |
 | `appeals/statewide/calendar.md` | The year by season |
