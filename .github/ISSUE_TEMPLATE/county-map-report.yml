@@ -1,0 +1,77 @@
+name: County map report
+description: Your AI's research on whether a county's property taxes can be mapped. Official sources only. No personal data.
+title: "County map report: <County> (<FIPS>)"
+labels: ["county-map-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
+
+        Paste what your AI found using the "Do it yourself" prompt on the BlueprintLiberty.com county map. Every fact needs an official link. Do not enter owner names, addresses, parcel numbers or your own dollar amounts. Call signs only.
+  - type: input
+    id: county
+    attributes:
+      label: County and FIPS
+      placeholder: "Sheridan, 20179"
+    validations:
+      required: true
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Verdict
+      options:
+        - CAN BE MAPPED
+        - CAN'T BE MAPPED YET
+    validations:
+      required: true
+  - type: input
+    id: budget
+    attributes:
+      label: 2026 budget and mill levy source (link)
+      description: The county's own page or the Kansas Department of Administration budget file.
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: input
+    id: gis
+    attributes:
+      label: GIS site, map service or API with taxing district boundaries (link, or "none found")
+      placeholder: "https://  or  none found"
+    validations:
+      required: true
+  - type: textarea
+    id: districts
+    attributes:
+      label: Taxing districts and 2026 mills
+      description: One per line - Name, kind (city, school district, township, fire, library, drainage, other), mills, source link. Mark anything not confirmed UNVERIFIED.
+      placeholder: |
+        Hoxie, city, 00.000, https://...
+        USD 412 Hoxie, school district, 00.000, https://...
+    validations:
+      required: true
+  - type: textarea
+    id: missing
+    attributes:
+      label: If it can't be mapped yet, what exactly is missing?
+  - type: textarea
+    id: json
+    attributes:
+      label: Research JSON (county-map-report/1)
+      description: Paste the JSON block your AI made at the end of the prompt, exactly as it gave it. The format is in MAP-STATUS.md.
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: by
+    attributes:
+      label: Your call sign
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: Every fact has an official link, and nothing has owner names, addresses or parcel numbers.
+          required: true
