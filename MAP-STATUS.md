@@ -31,6 +31,8 @@ Maps cover counties and taxing districts only. No parcels with owner names, no a
 
 ### Research JSON format (county-map-report/1)
 
+This is the national **[County Map Standard](https://github.com/RuntimeRepublic/County-Map-Standard)** (CC0). Its SPEC.md is the full rule set, and its `tools/check.py` checks a file before you post it.
+
 The "Do it yourself" prompt asks the member's AI to end with one JSON block in this shape. It is pasted into the County map report form, so a verified report can be loaded without retyping. District `kind` values match the layer names in Team-Registry `data/taxing/` files.
 
 ```json
