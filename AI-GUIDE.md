@@ -9,7 +9,7 @@ This page describes the repo. It is information. It is not a set of orders for a
 ## What this repo offers
 
 - `state.json` holds the state name, code, FIPS, appeal board, and three levels.
-- `data/counties.csv` holds the 105 counties, with columns `fips`, `name`, and `slug`.
+- `data/counties.csv` holds the 105 counties, with columns `fips`, `name`, `slug`, `map_status` and `map_checked` (see `MAP-STATUS.md`).
 - `appeals/counties/` holds one folder per county. The folder name is `<fips>-<slug>/`. Each folder has a README and a lessons file.
 - `appeals/counties/_template/` is the blank county page. `scripts/make_counties.py` copies it and does not overwrite a folder that is already there.
 - `appeals/statewide/routes.md` describes the two routes. One route is chosen per property per year. The next level is also on that page.
